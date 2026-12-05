@@ -1,9 +1,9 @@
 name: GDTF Share esitle
-# 2 saatte bir: GDTF Share listesini alir, yeni / degisen fixture'lari 3D govde + plan sembolune cevirir (f/*.json + index.json).
+# Saatte bir (5 Ara: 2 saatlik koşular hiç başlamadı, GitHub atlıyor): GDTF Share listesini alir, yeni / degisen fixture'lari 3D govde + plan sembolune cevirir (f/*.json + index.json).
 # GDTF Share sarti: onbellek 24 saatten eski olamaz (onerilen ~120 dk). Hesap yalniz secret'ta: GDTF_USER, GDTF_PASS.
 on:
   schedule:
-    - cron: '17 */2 * * *'
+    - cron: '7 * * * *'   # GitHub zamanlanmış koşuları sık atlıyor (yedek depoda saatlik iş günde ~3 kez koştu); saatte bir denenir, değişmeyen fixture inmez
   workflow_dispatch:
     inputs:
       deneme:
