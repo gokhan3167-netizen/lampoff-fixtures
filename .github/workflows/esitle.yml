@@ -1,5 +1,5 @@
 name: GDTF Share esitle
-# Saatte bir (5 Ara: 2 saatlik koşular hiç başlamadı, GitHub atlıyor): GDTF Share listesini alir, yeni / degisen fixture'lari 3D govde + plan sembolune cevirir (f/*.json + index.json).
+# Saatte bir (5 Ara: 2 saatlik koşular hiç başlamadı, GitHub atlıyor): GDTF Share listesini alir, yeni / degisen fixture'lari 3D govde + plan sembolune (f/*.json + index.json), mod / Ch bilgisini d/*.json + liste.json olarak yazar (6 Ara).
 # GDTF Share sarti: onbellek 24 saatten eski olamaz (onerilen ~120 dk). Hesap yalniz secret'ta: GDTF_USER, GDTF_PASS.
 on:
   schedule:
@@ -33,7 +33,7 @@ jobs:
       - name: Kaydet (yalniz degisiklik varsa)
         run: |
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A f k index.json durum.json
+          git add -A f d k index.json liste.json durum.json
           if git diff --cached --quiet; then echo "degisiklik yok"; exit 0; fi
           git commit -q -m "GDTF Share esitleme $(date -u +%F' '%H:%M)"
           for i in 1 2 3; do git push && break; git pull --rebase -q; done
