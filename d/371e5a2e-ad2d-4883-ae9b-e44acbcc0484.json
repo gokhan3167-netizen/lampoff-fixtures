@@ -1,0 +1,1 @@
+{"b":"Showtec","m":"Spectral M800","t":"beam","modes":[["ARC1S",5,"D,R,G,B,S"],["ARC1D",4,"D,R,G,B"],["ARC1",3,"R,G,B"],["HSV",3,"x,x,D"],["Tour (Classic Strobe)",9,"D,R,G,B,x,S,x,SP,x"],["Tour (Special Strobe)",9,"D,R,G,B,x,S,x,SP,x",{"st":[10,99]}]],"ba":25,"sz":[0.25,0.045,0.195],"src":"GDTF Share","up":"User","rid":138750,"rev":"Fixed Tour mode","mod":1776255346}

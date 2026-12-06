@@ -1,0 +1,1 @@
+{"b":"S-LIGHT","m":"S-PAR IP","t":"par","modes":[["2CH",2,"D,CTO"],["6CH",6,"R,G,B,W,A,x"],["8CH",8,"D,S,R,G,B,W,A,x",{"st":[10,255]}],["11CH",11,"D,R,G,B,W,A,x,S,CTO,x,SP",{"st":[10,255]}]],"ba":20,"sz":[0.25,0.045,0.195],"src":"GDTF Share","up":"User","rid":154999,"rev":"1.0","mod":1786375801}

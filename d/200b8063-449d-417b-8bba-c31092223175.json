@@ -1,0 +1,1 @@
+{"b":"Prolights","m":"EclFresnel2kVW","t":"fresnel","modes":[["UNO_1Ch",1,"D"],["DUO_2Ch",2,"D,CTO"],["Basic_3ch",3,"D,W,W"],["Standard_5ch",5,"D,D2,S,CTO,CTO2",{"st":[2,62]}],["Extended_11ch",11,"D,D2,S,CTO,CTO2,x,W,W2,W,W2,CT",{"st":[2,62]}]],"ba":30.3,"src":"GDTF Share","up":"Manuf.","rid":168714,"rev":"Rev 011 - Custom attributes alignment","mod":1794309698}

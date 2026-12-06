@@ -1,0 +1,1 @@
+{"b":"Prolights","m":"EclMiniFRVW","t":"fresnel","modes":[["UNO_1ch",1,"D"],["DUO_2ch",2,"D,CTO"],["Basic_3ch",3,"D,W,W"],["Standard_5ch",5,"D,D2,S,CTO,CTO2",{"st":[2,62]}],["Extended_11ch",11,"D,D2,S,CTO,CTO2,x,W,W2,W,W2,CT",{"st":[2,62]}]],"ba":42.5,"src":"GDTF Share","up":"Manuf.","rid":170509,"rev":"Rev 015 - Reduced geometry - Custom attributes alignment","mod":1795446202}

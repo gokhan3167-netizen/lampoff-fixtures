@@ -1,0 +1,1 @@
+{"b":"S-LIGHT","m":"S-LIGHT S-PAR IP","t":"par","modes":[["2CH CTO",2,"D,CTO"],["6CH",6,"R,G,B,W,A,UV"],["8CH Strobe",8,"D,S,R,G,B,W,A,UV",{"st":[10,255]}],["11CH",11,"D,R,G,B,W,A,UV,S,CTO,x,CW",{"cw":[[0,4,"ffffff"]],"st":[10,255]}]],"ba":16.2,"sz":[0.18,0.18,0.165],"src":"GDTF Share","up":"User","rid":166591,"rev":"V_1_2","mod":1793196436}

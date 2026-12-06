@@ -1,0 +1,1 @@
+{"b":"Eurolite","m":"LED IP PIX Strobe","t":"strobe","modes":[["10ch Mode",10,"R,G,B,W,W,S,x,x,x,x",{"st":[0,255]}],["18ch",18,"D,R,G,B,W,W,CTO,x,x,S,S,x,x,S,x,x,x,x",{"st":[0,255]}],["32ch",32,"W,W,W,W,W,W,W,W,R,G,B,R,G,B,R,G,B,R,G,B,R,G,B,R,G,B,R,G,B,R,G,B"]],"ba":120,"sz":[0.36,0.045,0.15],"src":"GDTF Share","up":"Manuf.","rid":136409,"rev":"SteinigkeAZ","mod":1775029780}

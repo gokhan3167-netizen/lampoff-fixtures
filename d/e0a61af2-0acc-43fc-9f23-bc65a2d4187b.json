@@ -1,0 +1,1 @@
+{"b":"CSM","m":"CSM Quad Blinder","t":"blinder","modes":[["Mode H (2ch)",2,"D,S",{"st":[5,255]}],["Mode D (4ch)",4,"D,D,D,D"],["Mode A (8ch)",8,"D,D,D,D,D,S,FX,FX",{"st":[5,255]}]],"ba":53.130001,"sz":[0.38,0.38,0.155],"src":"GDTF Share","up":"User","rid":62692,"rev":"3 mode support, Capture profile pending verification.","mod":1769003396}

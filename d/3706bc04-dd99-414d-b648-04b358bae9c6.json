@@ -1,0 +1,1 @@
+{"b":"FLASH","m":"parACCU 620 IP WDMX","t":"par","modes":[["2ch",2,"D,CTO"],["6ch",6,"R,G,B,W,A,UV"],["8ch",8,"D,S,R,G,B,W,A,UV",{"st":[10,255]}],["11ch",11,"D,R,G,B,W,A,UV,S,CTO,x,x",{"st":[10,255]}]],"ba":15,"sz":[0.19,0.08,0.2],"src":"GDTF Share","up":"Manuf.","rid":81205,"rev":"FLASH_v1","mod":1769003533}

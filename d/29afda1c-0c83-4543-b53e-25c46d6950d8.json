@@ -1,0 +1,1 @@
+{"b":"Stage4","m":"REPAR 7 FAU","t":"par","modes":[["6ch",6,"R,G,B,W,A,UV"],["8ch",8,"D,S,R,G,B,W,A,UV",{"st":[0,255]}],["12ch",12,"R,R2,G,G2,B,B2,W,W2,A,A2,UV,UV2"],["20ch",20,"D,D2,S,S,x,x,x,R,R2,G,G2,B,B2,W,W2,A,A2,UV,UV2,CT",{"st":[0,255]}]],"ba":25,"sz":[0.2,0.045,0.17],"src":"GDTF Share","up":"User","rid":131875,"rev":"Rev2","mod":1772634418}
