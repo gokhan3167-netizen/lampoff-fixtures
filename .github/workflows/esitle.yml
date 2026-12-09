@@ -1,9 +1,9 @@
 name: GDTF Share esitle
-# Saatte bir (5 Ara: 2 saatlik koşular hiç başlamadı, GitHub atlıyor): GDTF Share listesini alir, yeni / degisen fixture'lari 3D govde + plan sembolune (f/*.json + index.json), mod / Ch bilgisini d/*.json + liste.json olarak yazar (6 Ara).
+# Gunde en cok 2 tarama (Gokhan 9 Ara): saatte bir denenir ama son eşitlemeden 11 saat gecmediyse hemen biter (GitHub zamanlanmis koşulari sik atliyor; boylece 24 saat siniri da korunur). GDTF Share listesini alir, yeni / degisen fixture'lari 3D govde + plan sembolune (f/*.json + index.json), mod / Ch bilgisini d/*.json + liste.json olarak yazar (6 Ara).
 # GDTF Share sarti: onbellek 24 saatten eski olamaz (onerilen ~120 dk). Hesap yalniz secret'ta: GDTF_USER, GDTF_PASS.
 on:
   schedule:
-    - cron: '7 * * * *'   # GitHub zamanlanmış koşuları sık atlıyor (yedek depoda saatlik iş günde ~3 kez koştu); saatte bir denenir, değişmeyen fixture inmez
+    - cron: '7 * * * *'   # saatte bir denenir; 11 saatten taze veri varsa tarama yapilmaz
   workflow_dispatch:
     inputs:
       deneme:
@@ -20,10 +20,19 @@ jobs:
     timeout-minutes: 90
     steps:
       - uses: actions/checkout@v5
-      - uses: actions/setup-node@v5
+      - name: Son esitlemeden 11 saat gecti mi (yalniz zamanlanmis koşu)
+        id: vakit
+        run: |
+          if [ "${{ github.event_name }}" != "schedule" ]; then echo "git=1" >> $GITHUB_OUTPUT; exit 0; fi
+          yas=$(node -e "const t=Date.parse(require('./index.json').t||0);console.log(Math.floor((Date.now()-t)/36e5))" 2>/dev/null || echo 99)
+          echo "son esitleme $yas saat once"
+          if [ "$yas" -ge 11 ]; then echo "git=1" >> $GITHUB_OUTPUT; else echo "git=0" >> $GITHUB_OUTPUT; fi
+      - if: steps.vakit.outputs.git == '1'
+        uses: actions/setup-node@v5
         with:
           node-version: 22
       - name: GDTF Share -> f/*.json + index.json
+        if: steps.vakit.outputs.git == '1'
         env:
           GDTF_USER: ${{ secrets.GDTF_USER }}
           GDTF_PASS: ${{ secrets.GDTF_PASS }}
@@ -31,6 +40,7 @@ jobs:
           DENEME: ${{ inputs.deneme || '0' }}
         run: node esitle.mjs .
       - name: Kaydet (yalniz degisiklik varsa)
+        if: steps.vakit.outputs.git == '1'
         run: |
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A f d k index.json liste.json durum.json
