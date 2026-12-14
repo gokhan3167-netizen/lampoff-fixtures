@@ -1,1 +1,1 @@
-{"b":"Lotus Light","m":"ST 100","t":"strobe","modes":[["16 Channel",16,"D,S,R,G,B,x,x,S,W,S,S,S,x,x,x,x",{"st":[6,250]}],["4 Channel",4,"R,G,B,W"]],"sz":[1,0.085,0.13],"src":"GDTF Share","up":"User","rid":142178,"rev":"ST 100","mod":1778498889}
+{"b":"Lotus Light","m":"ST 100","t":"strobe","modes":[["168 Channel",3,"D,G,B"],["16 Channel",16,"D,S,R,G,B,x,x,S,W,x,SP,S,FX,FX,x,x"],["4 Channel",4,"R,G,B,W"]],"ba":60,"src":"GDTF Share","up":"User","rid":173211,"rev":"ST 100 V1","mod":1797275071}
