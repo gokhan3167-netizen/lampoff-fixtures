@@ -1,1 +1,1 @@
-{"b":"ETC","m":"Colorsource Spot V without Multiverse","t":"spot","modes":[["Direct",9,"D,R,G,B,x,L,S,FN,x",{"st":[0,255]}],["Standard",7,"D,R,G,B,S,FN,x",{"st":[0,255]}],["1CH",1,"D"],["RGB",3,"R,G,B"]],"ba":27,"sz":[0.19115,0.20574,0.676335],"src":"GDTF Share","up":"User","rid":151437,"rev":"Added two more DMX Modes and RDM info","mod":1797083616}
+{"b":"ETC","m":"Colorsource Spot V","t":"spot","modes":[["Direct",8,"D,R,G,B,x,L,S,FN",{"st":[0,255]}]],"ba":27,"sz":[0.19115,0.20574,0.676335],"src":"GDTF Share","up":"User","rid":56686,"rev":"ver 0.1","mod":1798784683}
